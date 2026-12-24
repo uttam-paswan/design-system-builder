@@ -25,6 +25,7 @@ To let Claude work in a Figma file, connect Figma first. The code part needs no 
 | `references/` | Discovery, tokens, components, Figma, code, using both, mistakes |
 | `assets/` | Playbook template, example tokens, example color pairs |
 | `scripts/check_tokens.py` | Contrast, missing variables and raw colors in code |
+| `scripts/figma-scan.js` | Values in Figma that aren't connected to the right token |
 
 Try the check on the example:
 

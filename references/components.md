@@ -46,6 +46,9 @@ Check touch targets. WCAG 2.2 AA asks for at least 24 by 24 CSS pixels, with exc
 - Every color, space, radius, type and effect value comes from a theme token
 - Text pairs are used on the background they were made for
 - Long text, missing icon and narrow width all hold up
+- Filled and outlined styles are the same height at each size
+- The focus ring is visible on every style and not cut off by a parent
+- Icons keep the right color after a swap
 - Light and dark both checked, if both exist
 - Keyboard use and focus work (code)
 

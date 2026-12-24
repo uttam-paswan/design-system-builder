@@ -1,5 +1,6 @@
 /* A small worked example. Replace the values with your own brand. */
-:root {
+:root,
+[data-theme="light"] {
   /* Primitive: raw values, never used by components */
   --white: #ffffff;
   --slate-50: #f8fafc;

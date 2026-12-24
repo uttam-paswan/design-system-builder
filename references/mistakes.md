@@ -21,6 +21,9 @@ All of these come from a real build. Most looked correct on screen.
 | Every possible state drawn up front | Check real systems, then choose |
 | Dozens of variants built separately | Finish one, then clone it |
 | Several components half built | Finish and check one at a time |
+| Focus ring checked on one style only | Look at it on every style, in light and dark |
+| Outlined buttons a little taller than filled ones | Keep the border out of the layout size |
+| Trusting a clean scan | Take a screenshot too. A connected value can still look wrong |
 | Repeated workarounds for the same tool limit | After two failures, question the approach |
 
 ## Scope and references
@@ -46,4 +49,5 @@ All of these come from a real build. Most looked correct on screen.
 | --- | --- |
 | Trusting an export to be complete | Use the checklist in `figma-and-code.md` |
 | Framework defaults left available | Remove them so off-system values fail |
+| A shadow border and a shadow focus ring on one element | Use `outline` for focus |
 | Contrast rules kept only as notes | Turn them into a test |

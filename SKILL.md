@@ -59,6 +59,7 @@ Pause for approval after phases 1 and 2. After that, follow the pace set in the 
 - **Connect values as you create them.** "Hardcode now, connect later" looks finished and silently ignores every later token change.
 - **Check connections, not only looks.** A hardcoded value and a token can look identical.
 - **Calculate contrast.** Never judge it by eye. Use `scripts/check_tokens.py` or the same WCAG formula.
+- **Scan, then look.** Run the scan for connections, then view a screenshot of every style in every mode. Each catches faults the other misses.
 - **Propose new values before using them.** If a design needs a value the tokens lack, name it, say why, and wait for a yes.
 - **Never merge a conflict quietly.** If a new document or request contradicts a recorded decision, say which one, show the recorded reason, and ask which wins.
 - **A polished reference is not an instruction.** Borrow what fits the brief and leave the rest.

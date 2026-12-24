@@ -11,8 +11,9 @@ Find the framework and version, existing tokens, global styles, theme switching,
 `assets/tokens.example.css` is a small working example.
 
 ```css
-:root {
+:root, [data-theme="light"] {
   /* Primitive: never used by components */
+  --orange-400: #fb923c;
   --orange-500: #f97316;
   --stone-950: #0c0a09;
 
@@ -26,6 +27,7 @@ Find the framework and version, existing tokens, global styles, theme switching,
 ```
 
 - Define every theme token in light. In dark, override what changes.
+- Name light as well as `:root`, so a light section can sit inside a dark page, as on a preview page.
 - Set `color-scheme` per theme so form controls and scrollbars match.
 - If the theme follows the system or is saved, set it before first paint to avoid a flash.
 
@@ -65,14 +67,18 @@ Use `rem` for the minimum, maximum and intercept so text still responds to brows
 ## 5. Effects
 
 - `box-shadow` supports spread. `filter: drop-shadow()` does not, so a shadow designed with spread will look different there.
-- Focus example:
+- Focus: use `outline`. It cannot be overwritten by a shadow or a border made from a shadow, and it still shows in Windows high contrast mode.
 
 ```css
 :focus-visible {
-  outline: 2px solid transparent; /* shown in Windows high contrast mode */
-  box-shadow: 0 0 0 2px var(--bg-page), 0 0 0 4px var(--ring-focus);
+  outline: 2px solid var(--ring-focus);
+  outline-offset: 2px;
 }
 ```
+
+- If the design needs a shadow ring instead, check it on every style. A component whose border or elevation also uses `box-shadow` will lose one of them.
+- A parent with `overflow: hidden` cuts focus rings off.
+- Keep outlined and filled styles the same height: give both a border, transparent on the filled one, or draw the border inside.
 
 ## 6. States and motion
 
