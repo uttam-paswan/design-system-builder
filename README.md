@@ -2,6 +2,12 @@
 
 A skill that helps Claude build, extend or check a design system in Figma, in code, or in both. It brings the order of work, the rules and the checks. You bring the brand and the decisions.
 
+## A starting point, not a finished design system
+
+There is no library of ready-made components inside. This gives you a way to build your own, without repeating many of the mistakes and back and forth behind it.
+
+It doesn't cover every component, so you will hit problems it hasn't seen. When you do, work out what went wrong, fix it, and write it in your own playbook. There's a template in `assets/`.
+
 ## Use it
 
 1. Add this folder to Claude as a skill.
