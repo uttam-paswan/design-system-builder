@@ -1,3 +1,5 @@
+![Design System Builder: a free skill for Figma, code or both](assets/design-system-builder-cover.png)
+
 # Design System Builder
 
 A skill that helps Claude build, extend or check a design system in Figma, in code, or in both. It brings the order of work, the rules and the checks. You bring the brand and the decisions.
