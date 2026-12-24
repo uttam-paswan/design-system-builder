@@ -1,0 +1,51 @@
+/* A small worked example. Replace the values with your own brand. */
+:root {
+  /* Primitive: raw values, never used by components */
+  --white: #ffffff;
+  --slate-50: #f8fafc;
+  --slate-300: #cbd5e1;
+  --slate-500: #64748b;
+  --slate-600: #475569;
+  --slate-950: #020617;
+  --teal-300: #5eead4;
+  --teal-700: #0f766e;
+  --red-300: #fca5a5;
+  --red-700: #b91c1c;
+
+  /* Theme: what components use */
+  --bg-page: var(--white);
+  --bg-subtle: var(--slate-50);
+  --bg-brand: var(--teal-700);
+  --text-primary: var(--slate-950);
+  --text-secondary: var(--slate-600);
+  --text-on-brand: var(--white);
+  --text-link: var(--teal-700);
+  --text-error: var(--red-700);
+  --border-control: var(--slate-500);
+  --ring-focus: var(--teal-700);
+  --shadow-color: rgb(2 6 23 / 0.12);
+
+  --space-2: 0.5rem;
+  --space-4: 1rem;
+  --radius-control: 0.5rem;
+  --duration-fast: 150ms;
+
+  /* 32px at 375 wide, 56px at 1440 wide */
+  --text-size-display: clamp(2rem, 1.4718rem + 2.2535vw, 3.5rem);
+
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg-page: var(--slate-950);
+  --bg-subtle: #0f172a;
+  --bg-brand: var(--teal-300);
+  --text-primary: var(--slate-50);
+  --text-secondary: var(--slate-300);
+  --text-on-brand: var(--slate-950);
+  --text-link: var(--teal-300);
+  --text-error: var(--red-300);
+  --ring-focus: var(--teal-300);
+  --shadow-color: rgb(0 0 0 / 0.5);
+  color-scheme: dark;
+}

@@ -1,0 +1,10 @@
+[
+  { "fg": "--text-primary", "bg": "--bg-page", "min": 4.5 },
+  { "fg": "--text-primary", "bg": "--bg-subtle", "min": 4.5 },
+  { "fg": "--text-secondary", "bg": "--bg-page", "min": 4.5 },
+  { "fg": "--text-on-brand", "bg": "--bg-brand", "min": 4.5 },
+  { "fg": "--text-link", "bg": "--bg-page", "min": 4.5 },
+  { "fg": "--text-error", "bg": "--bg-page", "min": 4.5 },
+  { "fg": "--border-control", "bg": "--bg-page", "min": 3 },
+  { "fg": "--ring-focus", "bg": "--bg-page", "min": 3 }
+]
